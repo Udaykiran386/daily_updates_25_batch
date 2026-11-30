@@ -1,3 +1,17 @@
+------28-11-2026------
+Revised Python functions, including function definitions, arguments, parameters, and return statements.
+Explored different ways of implementing the yield keyword in Python.
+Understood how yield works in generators and how it returns values one at a time.
+Worked on coding problems using the yield keyword to understand its implementation.
+Revised Pandas basics, including Series and DataFrames.
+
+------27-11-2026------
+Learned Regular Expressions (RegEx) in Python and explored their usage for pattern matching.
+Worked with different RegEx functions and patterns to identify and extract specific text.
+Revised Python memory management concepts and garbage collection.
+Worked on for loops and explored their usage in different scenarios.
+Revised Python functions and iterators, focusing on their functionality and implementation.
+
 ------26-11-2026------
 Worked on OOP concepts in Python and practiced different problem-solving questions.
 Worked on class and object concepts, inheritance, polymorphism, and related OOP functionalities.
