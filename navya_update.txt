@@ -1,3 +1,35 @@
+------12-12-2026------
+Worked on Python functions and recursion, understanding their implementation and use cases.
+Explored OOP concepts, focusing on classes and objects.
+Worked on polymorphism and inheritance in Python.
+Explored different types of inheritance, including single, multiple, multilevel, hierarchical, and hybrid inheritance.
+Studied the functionality and implementation of hierarchical and hybrid inheritance.
+Explored shallow copy and deep copy in Python and understood the differences between them.
+
+------11-12-2026------
+Worked with Databricks and explored its workspace and environment for Apache Spark development.
+Started practicing PySpark and explored SparkSession and SparkContext.
+Learned about different types of Spark APIs, including Low-Level APIs, Structured APIs, and High-Level APIs.
+Explored Spark libraries such as Spark SQL, DataFrame API, Dataset API, and Structured Streaming.
+Practiced reading data from CSV files and tables using spark.read.csv() and spark.read.table().
+Worked with show(), display(), and print() to view and understand DataFrame outputs.
+
+------10-12-2026------
+Started learning Apache Spark and explored its introduction and history.
+ Understood what Apache Spark is and its importance in Big Data processing.
+Explored Spark architecture and its major components.
+Learned about the roles of Driver, Executors, Cluster Manager, and Worker Nodes in Spark architecture.
+Explored different Spark deployment modes and their functionalities.
+Started working with Databricks and explored its platform, workspace, and basic environment setup.
+
+------01-12-2026------
+Worked on Pandas data cleaning techniques to handle missing and inconsistent data.
+Explored data transformation techniques to modify and manipulate DataFrame values.
+Worked with Pandas joins to combine data from multiple DataFrames.
+Learned different types of joins and their implementation in Pandas.
+Explored the merge() function to combine datasets based on common columns or keys.
+Worked on DataFrame operations to understand data manipulation and integration.
+
 ------28-11-2026------
 Revised Python functions, including function definitions, arguments, parameters, and return statements.
 Explored different ways of implementing the yield keyword in Python.
